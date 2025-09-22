@@ -1,0 +1,20 @@
+{
+  "name": "ai-harassment-detection-system",
+  "version": "1.0.0",
+  "description": "AI-Enabled Real-Time Harassment & Abuse Detection System",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "ai-service": "cd ai-service && python app_simple.py",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install && cd ../ai-service && pip install -r requirements.txt"
+  },
+  "keywords": ["ai", "harassment", "detection", "mern", "websocket"],
+  "author": "AI Project",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
